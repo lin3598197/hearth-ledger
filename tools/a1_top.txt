@@ -1,0 +1,37 @@
+Detailed expenditure with full-method standard errors
+Total number of households |  |  |  |  |  |  |  | 5,000
+1 | Food & non-alcoholic drinks |  |  |  |  | 73.70 | 2115 | 4,960 | 0.9
+Components of household expenditure (cont.) 
+1 | Food & non-alcoholic drinks (continued)
+2 | Alcoholic drink, tobacco & narcotics |  |  |  |  | 11.30 | 324 | 2,780 | 3.1
+3 | Clothing & footwear |  |  |  |  | 18.00 | 516 | 2,620 | 3.6
+Components of household expenditure (cont.) 
+3 | Clothing & footwear (continued)
+4 | Housing(net)2, fuel & power |  |  |  |  | 118.40 | 3399 | 4,990 | 1.8
+5 | Household goods & services  |  |  |  |  | 40.60 | 1165 | 4,620 | 3.9
+3 The figure included in total expenditure is net rent as opposed to gross rent.
+Components of household expenditure (cont.) 
+5 | Household goods & services (continued) 
+6 | Health |  |  |  |  | 11.90 | 340 | 2,800 | 5.8
+Components of household expenditure (cont.) 
+7 | Transport |  |  |  |  | 96.40 | 2768 | 4,440 | 2.6
+Components of household expenditure (cont.) 
+8 | Communication4 |  |  |  |  | 22.40 | 642 | 4,900 | 1.4
+9 | Recreation & culture |  |  |  |  | 82.10 | 2357 | 4,890 | 2.9
+Components of household expenditure (cont.) 
+9 | Recreation & culture (continued)
+10 | Education |  |  |  |  | 8.70 | 250 | 260 | 12.9
+10.199999999999999 | Payments for school trips, other ad-hoc expenditure |  |  |  |  | 0.50 | 14 | 70 | 35.4
+12 Recording of expenditure on package holidays was changed from 2011.
+Components of household expenditure (cont.) 
+11 | Restaurants & hotels |  |  |  |  | 49.20 | 1413 | 3,950 | 2.7
+12 | Miscellaneous goods and services |  |  |  |  | 49.80 | 1430 | 4,880 | 2.2000000000000002
+Components of household expenditure (cont.) 
+12 | Miscellaneous goods and services (continued)
+1-12 | All expenditure groups |  |  |  |  | 582.50 | 16721 | 5,000 | 1.3
+13 | Other expenditure items |  |  |  |  | 94.10 | 2702 | 4,850 | 2
+Components of household expenditure (cont.) 
+13 | Other expenditure items (continued)
+Total expenditure |  |  |  |  |  | 676.60 | 19423 | 5,000 | 1.2
+14 | Other items recorded
+16 Expressed as an income figure as opposed to an expenditure figure.

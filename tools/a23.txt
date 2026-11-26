@@ -1,0 +1,37 @@
+Table A23 |  |  |  |  |  |  |  |  |  |  |  |  | Back to Contents
+High level expenditure by household composition
+UK, financial year ending 2025
+ |  |  |  | Retired households |  |  |  |  |  | Non-retired |  |  | Retired and non-retired households
+ |  |  |  | State pension¹ |  |  | Other retired |  |  | One | Two |  | One adult |  |  | Two adults |  |  |  | Three or more adults
+ |  |  |  | One | Two  |  | One | Two |  | person | adults |  | with | with |  | with | with | with |  | without | with
+ |  |  |  | person | adults |  | person | adults |  |  |  |  | one | two |  | one | two | three |  | children | children
+ |  |  |  |  |  |  |  |  |  |  |  |  | child | or more |  | child | children | or more
+ |  |  |  |  |  |  |  |  |  |  |  |  |  | children |  |  |  | children
+Weighted number of households (thousands) |  |  |  | 830 | 460 |  | 2,550 | 2,830 |  | 4,950 | 6,460 |  | 550 | 550 |  | 2,390 | 2,450 | 950 |  | 2,530 | 1,220
+Total number of households in sample |  |  |  | 160 | 90 |  | 500 | 620 |  | 880 | 1,130 |  | 100 | 100 |  | 350 | 390 | 140 |  | 380 | 170
+Total number of persons in sample |  |  |  | 160 | 190 |  | 500 | 1,230 |  | 880 | 2,250 |  | 190 | 320 |  | 1,040 | 1,570 | 770 |  | 1,250 | 820
+Total number of adults in sample |  |  |  | 160 | 190 |  | 500 | 1,230 |  | 880 | 2,250 |  | 100 | 100 |  | 700 | 780 | 290 |  | 1,250 | 570
+Weighted average number of persons per household |  |  |  | 1.0 | 2.0 |  | 1.0 | 2.0 |  | 1.0 | 2.0 |  | 2.0 | 3.4 |  | 3.0 | 4.0 | 5.4 |  | 3.4 | 4.8
+Commodity or service |  |  |  |  | Average weekly household expenditure (£)
+1 | Food & non-alcoholic drinks |  |  | 38.90 | 73.50 |  | 40.60 | 79.50 |  | 40.30 | 73.20 |  | 55.00 | 69.40 |  | 81.60 | 98.30 | 119.60 |  | 110.10 | 125.60
+2 | Alcoholic drinks, tobacco & narcotics |  |  | 6.10 | 9.60 |  | 7.70 | 14.70 |  | 8.50 | 13.70 |  | 4.10 | 3.60 |  | 11.80 | 9.80 | 9.30 |  | 14.00 | 17.90
+3 | Clothing & footwear |  |  | 7.20 | 13.40 |  | 6.70 | 16.30 |  | 10.50 | 19.90 |  | 10.20 | 20.20 |  | 22.80 | 25.70 | 23.00 |  | 25.70 | 32.60
+4 | Housing(net)², fuel & power |  |  | 64.30 | 86.00 |  | 72.40 | 79.40 |  | 114.00 | 132.50 |  | 144.40 | 143.80 |  | 126.30 | 119.80 | 159.50 |  | 160.90 | 136.40
+5 | Household goods & services |  |  | 18.60 | 32.20 |  | 21.20 | 49.10 |  | 28.10 | 48.60 |  | 30.80 | 26.80 |  | 48.60 | 55.40 | 32.00 |  | 43.40 | 53.50
+6 | Health |  |  | .. | .. |  | .. | .. |  | .. | .. |  | .. | .. |  | .. | .. | .. |  | .. | ..
+7 | Transport |  |  | 16.40 | 52.40 |  | 30.80 | 101.30 |  | 54.30 | 115.10 |  | 42.90 | 53.80 |  | 120.40 | 133.10 | 106.10 |  | 140.50 | 188.90
+8 | Communication |  |  | 13.80 | 17.80 |  | 15.20 | 21.60 |  | 14.80 | 23.10 |  | 20.40 | 18.90 |  | 24.10 | 27.20 | 26.90 |  | 32.30 | 39.30
+9 | Recreation & culture |  |  | 31.80 | 78.30 |  | 46.20 | 103.20 |  | 40.40 | 100.90 |  | 71.80 | 58.50 |  | 93.30 | 116.80 | 72.00 |  | 98.90 | 110.30
+10 | Education |  |  | .. | : |  | .. | .. |  | .. | .. |  | .. | .. |  | .. | .. | .. |  | .. | ..
+11 | Restaurants & hotels |  |  | 11.20 | 28.80 |  | 16.70 | 57.30 |  | 27.10 | 70.10 |  | 21.70 | 22.90 |  | 49.90 | 56.40 | 43.40 |  | 72.30 | 75.80
+12 | Miscellaneous goods & services |  |  | 27.20 | 38.00 |  | 33.30 | 59.30 |  | 27.90 | 55.40 |  | 30.50 | 44.20 |  | 61.10 | 57.70 | 53.20 |  | 67.40 | 75.50
+1-12 | All expenditure groups |  |  | 242.30 | 443.60 |  | 302.00 | 606.00 |  | 378.90 | 672.10 |  | 454.70 | 477.40 |  | 661.50 | 739.20 | 657.70 |  | 782.80 | 910.60
+13 | Other expenditure items |  |  | 29.00 | 54.40 |  | 41.30 | 85.30 |  | 68.00 | 115.20 |  | 47.60 | 68.80 |  | 134.30 | 144.00 | 100.90 |  | 99.30 | 115.40
+Total expenditure |  |  |  | 271.30 | 498.10 |  | 343.30 | 691.40 |  | 446.90 | 787.30 |  | 502.30 | 546.10 |  | 795.80 | 883.20 | 758.60 |  | 882.10 | 1,026.10
+Average weekly expenditure per person (£)
+Total expenditure |  |  |  | 271.30 | 249.00 |  | 343.30 | 345.70 |  | 446.90 | 393.60 |  | 251.10 | 160.70 |  | 265.30 | 220.80 | 141.50 |  | 262.00 | 214.20
+Note: The commodity and service categories are not comparable to those in publications before 2001-02.
+Please see background notes for symbols and conventions used in this report.
+1 Mainly dependent on state pensions and not economically active - see Methodology - Economically Inactive.
+2 Excluding mortgage interest payments, council tax and Northern Ireland rates Mortgage interest payments can be found in category 13.
+Source: Office for National Statistics

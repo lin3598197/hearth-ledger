@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hearth Ledger — a UK household money desk</title>
+<meta name="description" content="A working household budget site for the United Kingdom. Budget calculator, cost of living, debt and interest, savings, benefits, and what households at every income level spend — all on published official figures.">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="components.css">
+<script type="module" src="main.js"></script>
+</head>
+<body>
+<a class="skip" href="#view">Skip to the page</a>
+
+<header class="masthead">
+  <div class="wrap masthead-in">
+    <a class="brand" href="#/">
+      <span class="brand-mark" aria-hidden="true">£</span>
+      <span class="brand-text">
+        <strong>Hearth Ledger</strong>
+        <em>the UK household money desk</em>
+      </span>
+    </a>
+    <p class="masthead-note">United Kingdom · pounds sterling<br>Official figures to November 2026</p>
+  </div>
+</header>
+
+<nav class="tabs" aria-label="Sections of the site">
+  <div class="wrap tabs-in" id="tabs">
+    <a href="#/" data-route="home">This month</a>
+    <a href="#/budget" data-route="budget">Budget calculator</a>
+    <a href="#/cost-of-living" data-route="cost-of-living">Cost of living</a>
+    <a href="#/debt" data-route="debt">Debt &amp; interest</a>
+    <a href="#/savings" data-route="savings">Savings &amp; buffer</a>
+    <a href="#/benefits" data-route="benefits">Benefits</a>
+    <a href="#/income-bands" data-route="income-bands">By income</a>
+    <a href="#/numbers" data-route="numbers">Your numbers</a>
+    <a href="#/sources" data-route="sources">The data</a>
+    <a href="#/glossary" data-route="glossary">Glossary</a>
+  </div>
+</nav>
+
+<main id="view" class="wrap" tabindex="-1">
+  <noscript><p class="panel">This site is a set of calculators, so it needs JavaScript switched on. The figures behind it are published by the Office for National Statistics, Ofgem, the Department for Work and Pensions and the Bank of England; the <a href="#/sources">data notes</a> list each one.</p></noscript>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-in">
+    <p><strong>Hearth Ledger</strong> is a planning tool built from published UK statistics. It is not financial advice: it cannot see your circumstances, and official rules change. Every figure names its publisher and year, and the <a href="#/sources">data notes</a> list them all with their release dates.</p>
+    <p class="foot-meta">Figures checked 26 November 2026 · United Kingdom · GBP · Built as static files, no network needed</p>
+  </div>
+</footer>
+</body>
+</html>

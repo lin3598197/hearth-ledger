@@ -1,0 +1,76 @@
+###  A4
+Table A4 |  |  |  |  |  |  |  |  |  |  |  |  | Back to Contents
+High level expenditure by gross income decile
+UK, financial year ending 2025
+ |  |  |  | Lowest | Second | Third | Fourth | Fifth | Sixth | Seventh | Eighth | Ninth | Highest | All
+ |  |  |  | ten | decile | decile | decile | decile | decile | decile | decile | decile | ten | house-
+ |  |  |  | per cent | group | group | group | group | group | group | group | group | per cent | holds
+Lower boundary of group (£ per week)¹ |  |  |  |  | 304 | 471 | 620 | 772 | 940 | 1,122 | 1,359 | 1,669 | 2,280
+Mean of group (£ per week)² |  |  |  | 210 | 391 | 544 | 697 | 858 | 1,026 | 1,235 | 1,500 | 1,930 | 3,535
+Median of group (£ per week)² |  |  |  | 231 | 392 | 547 | 698 | 859 | 1,024 | 1,231 | 1,493 | 1,913 | 2,936
+Weighted number of households (thousands) |  |  |  | 2,870 | 2,870 | 2,870 | 2,870 | 2,880 | 2,860 | 2,880 | 2,870 | 2,870 | 2,870 | 28,710
+Total number of households in sample |  |  |  | 520 | 540 | 510 | 510 | 500 | 500 | 500 | 470 | 500 | 440 | 5,000
+Total number of persons in sample |  |  |  | 630 | 830 | 940 | 1,070 | 1,130 | 1,180 | 1,280 | 1,300 | 1,480 | 1,330 | 11,160
+Total number of adults in sample |  |  |  | 580 | 700 | 760 | 880 | 900 | 970 | 1,020 | 1,020 | 1,140 | 1,010 | 8,980
+Weighted average number of persons per household |  |  |  | 1.2 | 1.6 | 1.9 | 2.2 | 2.4 | 2.5 | 2.6 | 2.9 | 3.0 | 3.0 | 2.3
+Commodity or service |  |  |  |  | Average weekly household expenditure (£)
+1 | Food & non-alcoholic drinks |  |  | 41.70 | 50.60 | 58.30 | 69.40 | 68.10 | 77.70 | 85.40 | 86.70 | 94.90 | 104.20 | 73.70
+2 | Alcoholic drinks, tobacco & narcotics |  |  | 7.40 | 8.00 | 7.40 | 12.40 | 9.40 | 13.20 | 12.00 | 11.40 | 15.70 | 15.90 | 11.30
+3 | Clothing & footwear |  |  | 6.00 | 9.70 | 12.40 | 13.90 | 15.40 | 17.30 | 21.00 | 21.70 | 27.60 | 34.80 | 18.00
+4 | Housing(net)³, fuel & power |  |  | 79.70 | 103.40 | 103.30 | 117.90 | 119.60 | 130.00 | 134.00 | 133.80 | 109.90 | 152.50 | 118.40
+5 | Household goods & services |  |  | 18.80 | 21.00 | 28.40 | 34.10 | 28.50 | 34.20 | 39.50 | 46.80 | 54.70 | 100.10 | 40.60
+6 | Health |  |  | .. | .. | .. | .. | .. | .. | .. | .. | .. | .. | 11.90
+7 | Transport |  |  | 22.00 | 36.20 | 48.50 | 74.20 | 77.10 | 87.90 | 110.30 | 133.40 | 148.70 | 226.30 | 96.40
+8 | Communication |  |  | 13.30 | 15.20 | 18.00 | 21.90 | 22.00 | 23.00 | 25.20 | 25.50 | 28.80 | 31.00 | 22.40
+9 | Recreation & culture |  |  | 24.00 | 37.90 | 52.50 | 65.20 | 64.10 | 79.90 | 84.80 | 105.00 | 136.20 | 171.70 | 82.10
+10 | Education |  |  | .. | .. | .. | .. | .. | .. | .. | .. | .. | .. | 8.70
+11 | Restaurants & hotels |  |  | 14.40 | 20.20 | 25.20 | 32.30 | 41.20 | 47.70 | 53.90 | 63.50 | 73.20 | 120.60 | 49.20
+12 | Miscellaneous goods & services |  |  | 20.80 | 30.70 | 33.80 | 38.00 | 42.10 | 48.10 | 52.10 | 54.90 | 76.80 | 100.70 | 49.80
+1-12 | All expenditure groups |  |  | 259.10 | 341.60 | 397.90 | 494.70 | 501.20 | 570.80 | 635.20 | 704.50 | 788.70 | 1,132.20 | 582.50
+13 | Other expenditure items |  |  | 32.20 | 34.90 | 56.00 | 60.50 | 73.00 | 82.30 | 105.50 | 136.50 | 147.10 | 213.30 | 94.10
+Total expenditure |  |  |  | 291.30 | 376.50 | 453.90 | 555.20 | 574.20 | 653.10 | 740.70 | 841.00 | 935.80 | 1,345.60 | 676.60
+Average weekly expenditure per person (£)
+Total expenditure |  |  |  | 234.50 | 233.20 | 234.60 | 251.30 | 238.40 | 263.30 | 286.20 | 294.70 | 308.70 | 442.40 | 289.10
+Note: The commodity and service categories are not comparable to those in publications before 2001-02.
+Please see background notes for symbols and conventions used in this report.
+1 Lower boundary of FYE 2025 gross income decile groups (£ per week).
+2 Mean/median of FYE 2025 gross income decile groups (£ per week).
+3 Excluding mortgage interest payments, council tax and Northern Ireland rates. Mortgage interest payments can be found in category 13.
+Source: Office for National Statistics
+###  A5
+Table A5 |  |  |  |  |  |  |  |  |  |  |  |  | Back to Contents
+High level expenditure as a percentage of total expenditure by gross income decile
+UK, financial year ending 2025
+ |  |  |  | Lowest | Second | Third | Fourth | Fifth | Sixth | Seventh | Eighth | Ninth | Highest | All
+ |  |  |  | ten | decile | decile | decile | decile | decile | decile | decile | decile | ten | house-
+ |  |  |  | per cent | group | group | group | group | group | group | group | group | per cent | holds
+Lower boundary of group (£ per week)¹ |  |  |  |  | 304 | 471 | 620 | 772 | 940 | 1,122 | 1,359 | 1,669 | 2,280
+Mean of group (£ per week)² |  |  |  | 210 | 391 | 544 | 697 | 858 | 1,026 | 1,235 | 1,500 | 1,930 | 3,535
+Median of group (£ per week)² |  |  |  | 231 | 392 | 547 | 698 | 859 | 1,024 | 1,231 | 1,493 | 1,913 | 2,936
+Weighted number of households (thousands) |  |  |  | 2,870 | 2,870 | 2,870 | 2,870 | 2,880 | 2,860 | 2,880 | 2,870 | 2,870 | 2,870 | 28,710
+Total number of households in sample |  |  |  | 520 | 540 | 510 | 510 | 500 | 500 | 500 | 470 | 500 | 440 | 5,000
+Total number of persons in sample |  |  |  | 630 | 830 | 940 | 1,070 | 1,130 | 1,180 | 1,280 | 1,300 | 1,480 | 1,330 | 11,160
+Total number of adults in sample |  |  |  | 580 | 700 | 760 | 880 | 900 | 970 | 1,020 | 1,020 | 1,140 | 1,010 | 8,980
+Weighted average number of persons per household |  |  |  | 1.2 | 1.6 | 1.9 | 2.2 | 2.4 | 2.5 | 2.6 | 2.9 | 3.0 | 3.0 | 2.3
+Commodity or service |  |  |  |  | Percentage of total expenditure
+1 | Food & non-alcoholic drinks |  |  | 14 | 13 | 13 | 13 | 12 | 12 | 12 | 10 | 10 | 8 | 11
+2 | Alcoholic drinks, tobacco & narcotics |  |  | 3 | 2 | 2 | 2 | 2 | 2 | 2 | 1 | 2 | 1 | 2
+3 | Clothing & footwear |  |  | 2 | 3 | 3 | 3 | 3 | 3 | 3 | 3 | 3 | 3 | 3
+4 | Housing(net)³, fuel & power |  |  | 27 | 27 | 23 | 21 | 21 | 20 | 18 | 16 | 12 | 11 | 18
+5 | Household goods & services |  |  | 6 | 6 | 6 | 6 | 5 | 5 | 5 | 6 | 6 | 7 | 6
+6 | Health |  |  | .. | .. | .. | .. | .. | .. | .. | .. | .. | .. | 2
+7 | Transport |  |  | 8 | 10 | 11 | 13 | 13 | 13 | 15 | 16 | 16 | 17 | 14
+8 | Communication |  |  | 5 | 4 | 4 | 4 | 4 | 4 | 3 | 3 | 3 | 2 | 3
+9 | Recreation & culture |  |  | 8 | 10 | 12 | 12 | 11 | 12 | 11 | 12 | 15 | 13 | 12
+10 | Education |  |  | .. | .. | .. | .. | .. | .. | .. | .. | .. | .. | 1
+11 | Restaurants & hotels |  |  | 5 | 5 | 6 | 6 | 7 | 7 | 7 | 8 | 8 | 9 | 7
+12 | Miscellaneous goods & services |  |  | 7 | 8 | 7 | 7 | 7 | 7 | 7 | 7 | 8 | 7 | 7
+1-12 | All expenditure groups |  |  | 89 | 91 | 88 | 89 | 87 | 87 | 86 | 84 | 84 | 84 | 86
+13 | Other expenditure items |  |  | 11 | 9 | 12 | 11 | 13 | 13 | 14 | 16 | 16 | 16 | 14
+Total expenditure |  |  |  | 100 | 100 | 100 | 100 | 100 | 100 | 100 | 100 | 100 | 100 | 100
+Note: The commodity and service categories are not comparable to those in publications before 2001-02.
+Please see background notes for symbols and conventions used in this report.
+1 Lower boundary of FYE 2025 gross income decile groups (£ per week).
+2 Mean/median of FYE 2025 gross income decile groups (£ per week).
+3 Excluding mortgage interest payments, council tax and Northern Ireland rates. Mortgage interest payments can be found in category 13.
+Source: Office for National Statistics

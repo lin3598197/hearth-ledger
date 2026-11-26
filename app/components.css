@@ -1,0 +1,140 @@
+/* components.css — panels, inputs, tables, figures and the small parts they share.
+   Loaded after style.css; nothing here touches the page frame. */
+
+/* ---------- panels ---------- */
+.panel{background:var(--card);border:1px solid var(--rule);border-radius:var(--radius);padding:18px 20px;box-shadow:var(--shadow)}
+.panel-flush{padding:0;overflow:hidden}
+.panel-head{display:flex;align-items:baseline;justify-content:space-between;gap:12px;border-bottom:1px solid var(--rule);padding-bottom:9px;margin-bottom:14px}
+.panel-head h3{margin:0;font-size:14px;letter-spacing:.02em}
+.panel-head .tag{font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--mute)}
+.panel p:last-child{margin-bottom:0}
+
+.grid{display:grid;gap:18px}
+/* Grid items default to min-width:auto, so a wide table inside one widens the column instead of scrolling. */
+.grid > *{min-width:0}
+.grid-2{grid-template-columns:1fr 1fr}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-tool{grid-template-columns:minmax(320px,1fr) minmax(320px,1fr);align-items:start}
+.grid-side{grid-template-columns:1.55fr 1fr;align-items:start}
+/* auto-sized label column beside a chart or a ring, collapsing to one column on a phone */
+.grid-donut{grid-template-columns:auto 1fr;gap:16px;align-items:center}
+.grid-detail{grid-template-columns:1.5fr 1fr;gap:20px;align-items:start}
+
+/* ---------- form controls ---------- */
+.field{display:block;margin-bottom:11px}
+.field > span,.field-label{display:block;font-size:12px;font-weight:600;letter-spacing:.02em;color:var(--ink-2);margin-bottom:4px}
+.field-hint{display:block;font-size:11.5px;color:var(--mute);margin-top:3px;line-height:1.4}
+.input,.select{
+  width:100%;padding:8px 10px;font:inherit;font-size:14.5px;color:var(--ink);
+  background:#FFFDF9;border:1px solid var(--rule-2);border-radius:2px;
+  font-variant-numeric:tabular-nums;
+}
+.input:focus,.select:focus{outline:2px solid var(--ember);outline-offset:-1px;border-color:var(--ember)}
+.input-money{display:flex;align-items:center;background:#FFFDF9;border:1px solid var(--rule-2);border-radius:2px}
+.input-money > span{padding:0 0 0 9px;color:var(--mute);font-size:13px}
+.input-money input{flex:1;border:0;background:transparent;padding:8px 10px 8px 4px;font:inherit;font-size:14.5px;font-variant-numeric:tabular-nums;min-width:0}
+.input-money input:focus{outline:0}
+.input-money:focus-within{outline:2px solid var(--ember);outline-offset:-1px}
+input[type="range"]{width:100%;accent-color:var(--ember);margin:6px 0 2px}
+
+.row{display:flex;gap:10px;align-items:flex-end}
+.row > *{flex:1;min-width:0}
+.btn{
+  font:inherit;font-size:13px;font-weight:600;padding:8px 14px;border-radius:2px;cursor:pointer;
+  border:1px solid var(--ink);background:var(--ink);color:#FDF7EC;
+}
+.btn:hover{background:#000}
+.btn-ghost{background:transparent;color:var(--ink);border-color:var(--rule-2)}
+.btn-ghost:hover{background:var(--paper-2);border-color:var(--ink-2)}
+.btn-row{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+
+/* ---------- stat tiles ---------- */
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:1px;background:var(--rule);border:1px solid var(--rule);border-radius:var(--radius);overflow:hidden}
+.stat{background:var(--card);padding:12px 14px}
+.stat .k{font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--mute);margin-bottom:3px}
+.stat .v{font-family:var(--serif);font-size:24px;line-height:1.1;letter-spacing:-.01em}
+.stat .n{font-size:11.5px;color:var(--mute);margin-top:3px;line-height:1.4}
+.stat.is-good .v{color:var(--ok)}
+.stat.is-bad .v{color:var(--bad)}
+
+.result{
+  border:1px solid var(--ink);border-radius:var(--radius);padding:16px 18px;background:var(--paper-2);
+}
+.result .amount{font-family:var(--serif);font-size:40px;line-height:1;letter-spacing:-.02em;margin:2px 0 4px}
+.result.is-surplus{background:var(--pine-soft);border-color:#1F5C4C}
+.result.is-deficit{background:var(--ember-soft);border-color:var(--bad)}
+.result.is-deficit .amount{color:var(--bad)}
+.result .verdict{font-size:13px;line-height:1.5;color:var(--ink-2);margin:0}
+
+/* ---------- charts ---------- */
+.chart-donut{width:100%;max-width:250px;height:auto;display:block;margin:0 auto}
+.donut-value{font-family:var(--serif);font-size:22px;fill:var(--ink)}
+.donut-sub{font-size:10.5px;fill:var(--mute);letter-spacing:.08em;text-transform:uppercase}
+.donut-centre{font-size:11px;fill:var(--mute)}
+.chart-bars,.chart-hbars,.chart-stack{width:100%;height:auto;display:block}
+.axis-label{font-size:9.5px;fill:var(--mute)}
+.axis-note{font-size:9px;fill:var(--rule-2)}
+.hbar-label{font-size:11.5px;fill:var(--ink-2)}
+.hbar-value{font-size:11.5px;fill:var(--ink);font-weight:600}
+
+.legend{display:flex;flex-direction:column;gap:5px;margin:0;padding:0;list-style:none}
+.legend li{display:flex;align-items:baseline;gap:8px;font-size:12.5px}
+.legend .swatch{width:10px;height:10px;flex:0 0 10px;border-radius:1px;transform:translateY(1px)}
+.legend .amt{margin-left:auto;font-variant-numeric:tabular-nums;color:var(--ink-2)}
+.legend .sh{font-size:11px;color:var(--mute);width:38px;text-align:right}
+
+/* ---------- tables ---------- */
+.table-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch}
+table{border-collapse:collapse;width:100%;font-size:13px}
+th,td{text-align:left;padding:7px 10px;border-bottom:1px solid var(--rule);vertical-align:top}
+th{font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--mute);font-weight:700;background:var(--paper-2);border-bottom:1px solid var(--rule-2);white-space:nowrap}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+tbody tr:hover{background:#FDFAF3}
+tr.is-total td{font-weight:700;border-top:2px solid var(--ink-2);border-bottom:0;background:#FBF4E7}
+td .sub{display:block;font-size:11px;color:var(--mute);line-height:1.4;margin-top:1px}
+
+/* ---------- source lines, notes ---------- */
+.src{font-size:11.5px;color:var(--mute);line-height:1.45;margin:8px 0 0;padding-top:7px;border-top:1px dotted var(--rule-2)}
+.src b{color:var(--ink-2);font-weight:600}
+.note{background:var(--paper-2);border-left:3px solid var(--gold);padding:11px 14px;font-size:13px;line-height:1.55;margin:16px 0;color:var(--ink-2)}
+.note b{color:var(--ink)}
+.warn{border-left-color:var(--bad);background:var(--ember-soft)}
+
+/* ---------- definition lists, checklists ---------- */
+dl.defs{margin:0}
+dl.defs dt{font-weight:650;font-size:13.5px;margin-top:13px}
+dl.defs dt:first-child{margin-top:0}
+dl.defs dd{margin:2px 0 0;font-size:13px;color:var(--ink-2);line-height:1.55}
+
+ul.check{list-style:none;padding:0;margin:0}
+ul.check li{position:relative;padding:5px 0 5px 23px;font-size:13px;line-height:1.5;border-bottom:1px dotted var(--rule)}
+ul.check li:last-child{border-bottom:0}
+ul.check li::before{content:"";position:absolute;left:0;top:10px;width:11px;height:11px;border:1.5px solid var(--rule-2);border-radius:2px}
+ul.plain{margin:0;padding-left:18px}
+ul.plain li{font-size:13px;line-height:1.55;margin-bottom:5px;color:var(--ink-2)}
+
+/* ---------- home page cards ---------- */
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px;margin:0;padding:0;list-style:none}
+.cards a{
+  display:block;height:100%;text-decoration:none;color:inherit;background:var(--card);
+  border:1px solid var(--rule);border-radius:var(--radius);padding:14px 16px;box-shadow:var(--shadow);
+}
+.cards a:hover{border-color:var(--ink-2);background:#FFFCF5}
+.cards .no{font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--ember);font-weight:700}
+.cards .t{font-family:var(--serif);font-size:17px;margin:3px 0 4px;line-height:1.2}
+.cards .d{font-size:12.5px;color:var(--ink-2);line-height:1.5;margin:0}
+
+.pill{display:inline-block;font-size:10.5px;letter-spacing:.08em;text-transform:uppercase;padding:2px 7px;border-radius:2px;background:var(--pine-soft);color:var(--pine);font-weight:700;vertical-align:1px}
+.pill-warn{background:var(--ember-soft);color:var(--bad)}
+
+@media (max-width:860px){
+  .grid-2,.grid-3,.grid-tool,.grid-side,.grid-detail{grid-template-columns:1fr}
+  .grid-donut{grid-template-columns:1fr;justify-items:stretch}
+  .grid-donut > :first-child{justify-self:center}
+  .result .amount{font-size:32px}
+  .panel{padding:15px 15px}
+  th,td{padding:6px 8px}
+  table{font-size:12.5px}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .stat .v{font-size:20px}
+}

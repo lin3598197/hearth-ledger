@@ -1,0 +1,631 @@
+Table A1 |  |  |  |  |  |  |  |  |  |  |  |  | Back to Contents
+Detailed expenditure with full-method standard errors
+UK, financial year ending 2025
+ |  |  |  |  |  | Average weekly | Total | Recording | Percentage
+ |  |  |  |  |  | expenditure | weekly | house- | standard 
+ |  |  |  |  |  | all house- | expenditure | holds | error (full
+ |  |  |  |  |  | holds (£) | (£ million) | in sample | method)1
+Total number of households |  |  |  |  |  |  |  | 5,000
+Commodity or service |  |  |  |  | 
+1 | Food & non-alcoholic drinks |  |  |  |  | 73.70 | 2115 | 4,960 | 0.9
+1.1000000000000001 | Food  |  |  |  |  | 67.30 | 1931 | 4,950 | 0.9
+ | 1.1.1 | Bread, rice and cereals |  |  |  | 6.40 | 183 | 4,770 | 1.2
+ |  | 1.1.1.1 | Rice |  |  | 0.50 | 16 | 1,470 | 5
+ |  | 1.1.1.2 | Bread |  |  | 2.90 | 84 | 4,460 | 1.5
+ |  | 1.1.1.3 | Other breads and cereals |  |  | 2.90 | 84 | 3,970 | 1.7
+ | 1.1.2 | Pasta products |  |  |  | 0.60 | 17 | 2,040 | 3.4
+ | 1.1.3 | Buns, cakes, biscuits etc. |  |  |  | 5.00 | 144 | 4,440 | 1.7
+ |  | 1.1.3.1 | Buns, crispbread and biscuits |  |  | 3.00 | 87 | 4,180 | 1.9
+ |  | 1.1.3.2 | Cakes and puddings |  |  | 2.00 | 57 | 3,060 | 2.9
+ | 1.1.4 | Pastry (savoury) |  |  |  | 1.10 | 32 | 1,940 | 2.7
+ | 1.1.5 | Beef (fresh, chilled or frozen) |  |  |  | 2.30 | 65 | 2,050 | 3.4
+ | 1.1.6 | Pork (fresh, chilled or frozen) |  |  |  | 0.60 | 17 | 850 | 4.7
+ | 1.1.7 | Lamb (fresh, chilled or frozen) |  |  |  | 0.60 | 17 | 410 | 8.3000000000000007
+ | 1.1.8 | Poultry (fresh, chilled or frozen) |  |  |  | 2.80 | 80 | 2,580 | 2.6
+ | 1.1.9 | Bacon and ham |  |  |  | 0.80 | 24 | 1,810 | 3.2
+ | 1.1.10 | Other meats and meat preparations |  |  |  | 7.80 | 224 | 4,270 | 1.6
+ |  | 1.1.10.1 | Sausages |  |  | 1.10 | 31 | 2,120 | 3.2
+ |  | 1.1.10.2 | Offal, pate etc. |  |  | 0.10 | 3 | 470 | 9.5
+ |  | 1.1.10.3 | Other preserved or processed meat and meat preparations |  |  | 6.60 | 188 | 4,090 | 1.8
+ |  | 1.1.10.4 | Other fresh, chilled or frozen edible meat |  |  | 0.00~ | 1 | 30 | 24.2
+ | 1.1.11 | Fish and fish products |  |  |  | 3.10 | 90 | 3,100 | 2.6
+ |  | 1.1.11.1 | Fish (fresh, chilled or frozen) |  |  | 1.00 | 30 | 1,190 | 5
+ |  | 1.1.11.2 | Seafood, dried, smoked or salted fish |  |  | 0.60 | 19 | 1,070 | 4.5999999999999996
+ |  | 1.1.11.3 | Other preserved or processed fish and seafood |  |  | 1.50 | 42 | 2,370 | 3
+ | 1.1.12 | Milk |  |  |  | 2.20 | 62 | 4,130 | 1.9
+ |  | 1.1.12.1 | Whole milk |  |  | 0.60 | 16 | 1,300 | 3.9
+ |  | 1.1.12.2 | Low fat milk |  |  | 1.40 | 41 | 3,350 | 2.6
+ |  | 1.1.12.3 | Preserved milk |  |  | 0.20 | 5 | 230 | 12.1
+ | 1.1.13 | Cheese and curd |  |  |  | 2.70 | 77 | 3,550 | 2.1
+ | 1.1.14 | Eggs |  |  |  | 1.20 | 35 | 2,950 | 2.2000000000000002
+ | 1.1.15 | Other milk products and yoghurt |  |  |  | 2.90 | 84 | 3,950 | 1.8
+ |  | 1.1.15.1 | Other milk products |  |  | 1.40 | 41 | 2,990 | 2.4
+ |  | 1.1.15.2 | Yoghurt |  |  | 1.50 | 43 | 2,960 | 2.4
+ | 1.1.16 | Butter |  |  |  | 0.60 | 17 | 1,480 | 3.5
+ | 1.1.17 | Margarine, other vegetable fats and peanut butter |  |  |  | 0.60 | 18 | 1,900 | 2.8
+ | 1.1.18 | Cooking oils and fats |  |  |  | 0.60 | 18 | 1,050 | 5
+ |  | 1.1.18.1 | Olive oil |  |  | 0.40 | 10 | 400 | 7.9
+ |  | 1.1.18.2 | Edible oils and other edible animal fats |  |  | 0.30 | 8 | 740 | 5.4
+ | 1.1.19 | Fresh fruit |  |  |  | 4.40 | 126 | 4,230 | 2
+ |  | 1.1.19.1 | Citrus fruits (fresh) |  |  | 0.60 | 18 | 2,260 | 2.9
+ |  | 1.1.19.2 | Bananas (fresh) |  |  | 0.50 | 14 | 2,990 | 2.1
+ |  | 1.1.19.3 | Apples (fresh) |  |  | 0.50 | 16 | 1,830 | 2.8
+ |  | 1.1.19.4 | Pears (fresh) |  |  | 0.20 | 4 | 680 | 5.7
+ |  | 1.1.19.5 | Stone fruits (fresh) |  |  | 0.80 | 22 | 1,850 | 4.5
+ |  | 1.1.19.6 | Berries (fresh) |  |  | 1.80 | 53 | 2,900 | 2.7
+ | 1.1.20 | Other fresh, chilled or frozen fruits |  |  |  | 0.60 | 17 | 1,540 | 4.3
+ | 1.1.21 | Dried fruit and nuts |  |  |  | 1.10 | 31 | 1,880 | 4
+ | 1.1.22 | Preserved fruit and fruit based products |  |  |  | 0.10 | 4 | 660 | 7.2
+ | 1.1.23 | Fresh vegetables |  |  |  | 4.90 | 142 | 4,470 | 1.8
+ |  | 1.1.23.1 | Leaf and stem vegetables (fresh or chilled) |  |  | 1.10 | 32 | 3,240 | 2.4
+ |  | 1.1.23.2 | Cabbages (fresh or chilled) |  |  | 0.40 | 12 | 2,060 | 2.9
+ |  | 1.1.23.3 | Vegetables grown for their fruit (fresh, chilled or frozen) |  |  | 1.90 | 53 | 3,720 | 2.1
+ |  | 1.1.23.4 | Root crops, non-starchy bulbs and mushrooms (fresh, chilled or frozen) |  |  | 1.50 | 44 | 3,890 | 2.2999999999999998
+Note: The commodity and service categories are not comparable with those in publications before 2001-02.
+The numbering is sequential, it does not use actual COICOP codes.
+Please see background notes for symbols and conventions used in this report.
+1 From FYE 2025 onwards, the methodology used to produce standard errors (SE) for the LCF has been updated as part of a wider transition from legacy software 
+to open-source programming. The new approach improves alignment with the broader Household Finance Surveys weighting framework.
+Table A1
+Components of household expenditure (cont.) 
+UK, financial year ending 2025
+ |  |  |  |  |  | Average weekly | Total | Recording | Percentage
+ |  |  |  |  |  | expenditure | weekly | house- | standard 
+ |  |  |  |  |  | all house- | expenditure | holds | error (full
+ |  |  |  |  |  | holds (£) | (£ million) | in sample | method)
+Commodity or service |  |  |  |  | 
+1 | Food & non-alcoholic drinks (continued)
+ | 1.1.24 | Dried vegetables |  |  |  | 0.10 | 3 | 270 | 9.8000000000000007
+ | 1.1.25 | Other preserved or processed vegetables |  |  |  | 2.20 | 64 | 3,710 | 2.6
+ | 1.1.26 | Potatoes |  |  |  | 0.70 | 20 | 2,780 | 2.1
+ | 1.1.27 | Other tubers and products of tuber vegetables |  |  |  | 2.30 | 67 | 3,670 | 1.8
+ | 1.1.28 | Sugar and sugar products |  |  |  | 0.40 | 12 | 1,360 | 3.7
+ |  | 1.1.28.1 | Sugar |  |  | 0.20 | 7 | 990 | 3.9
+ |  | 1.1.28.2 | Other sugar products |  |  | 0.20 | 6 | 550 | 6.2
+ | 1.1.29 | Jams, marmalades |  |  |  | 0.30 | 10 | 1,200 | 4.4000000000000004
+ | 1.1.30 | Chocolate |  |  |  | 2.70 | 77 | 3,190 | 2.8
+ | 1.1.31 | Confectionery products |  |  |  | 1.00 | 28 | 2,210 | 3.2
+ | 1.1.32 | Edible ices and ice cream |  |  |  | 0.90 | 25 | 1,640 | 3.7
+ | 1.1.33 | Other food products |  |  |  | 3.50 | 99 | 4,080 | 2.4
+ |  | 1.1.33.1 | Sauces, condiments |  |  | 1.60 | 47 | 3,300 | 2.2000000000000002
+ |  | 1.1.33.2 | Baker's yeast, dessert preparations, soups |  |  | 1.30 | 38 | 2,360 | 4.5999999999999996
+ |  | 1.1.33.3 | Salt, spices, culinary herbs and other food products |  |  | 0.50 | 14 | 1,430 | 6.7
+1.2 | Non-alcoholic drinks |  |  |  |  | 6.40 | 184 | 4,350 | 1.9
+ | 1.2.1 | Coffee |  |  |  | 1.20 | 36 | 1,730 | 4
+ | 1.2.2 | Tea |  |  |  | 0.60 | 16 | 1,300 | 4.9000000000000004
+ | 1.2.3 | Cocoa and powdered chocolate |  |  |  | 0.10 | 4 | 290 | 9.9
+ | 1.2.4 | Fruit and vegetable juices |  |  |  | 1.20 | 34 | 2,440 | 2.8
+ | 1.2.5 | Mineral or spring waters |  |  |  | 0.50 | 14 | 1,060 | 5.9
+ | 1.2.6 | Soft drinks (inc. fizzy and ready to drink fruit drinks) |  |  |  | 2.80 | 80 | 2,960 | 3
+2 | Alcoholic drink, tobacco & narcotics |  |  |  |  | 11.30 | 324 | 2,780 | 3.1
+2.1 | Alcoholic drinks |  |  |  |  | 9.00 | 257 | 2,550 | 3.1
+ | 2.1.1 | Spirits and liqueurs (brought home) |  |  |  | 2.10 | 61 | 800 | 5.7
+ | 2.1.2 | Wines, fortified wines (brought home) |  |  |  | 4.60 | 131 | 1,730 | 4.2
+ |  | 2.1.2.1 | Wine from grape or other fruit (brought home) |  |  | 3.90 | 113 | 1,560 | 4.4000000000000004
+ |  | 2.1.2.2 | Fortified wine (brought home) |  |  | 0.10 | 4 | 100 | 14.3
+ |  | 2.1.2.3 | Champagne and sparkling wines (brought home) |  |  | 0.50 | 14 | 350 | 8.6
+ | 2.1.3 | Beer, lager, ciders and perry (brought home) |  |  |  | 2.20 | 64 | 1,350 | 4.5
+ |  | 2.1.3.1 | Beer and lager (brought home) |  |  | 1.90 | 55 | 1,160 | 4.7
+ |  | 2.1.3.2 | Ciders and perry (brought home) |  |  | 0.30 | 9 | 360 | 9.8000000000000007
+ | 2.1.4 | Alcopops (brought home) |  |  |  | 0.00~ | 1 | 50 | 20.100000000000001
+2.2000000000000002 | Tobacco and narcotics |  |  |  |  | 2.30 | 67 | 490 | 7.9
+ | 2.2.1 | Cigarettes |  |  |  | 1.30 | 38 | 300 | 11.2
+ | 2.2.2 | Cigars, other tobacco products and narcotics |  |  |  | 1.00 | 29 | 260 | 10.3
+ |  | 2.2.2.1 | Cigars |  |  | .. | .. | .. | ..
+ |  | 2.2.2.2 | Other tobacco |  |  | .. | .. | .. | ..
+ |  | 2.2.2.3 | Narcotics |  |  | .. | .. | .. | ..
+3 | Clothing & footwear |  |  |  |  | 18.00 | 516 | 2,620 | 3.6
+3.1 | Clothing |  |  |  |  | 14.60 | 420 | 2,440 | 4
+ | 3.1.1 | Men's outer garments |  |  |  | 3.50 | 100 | 690 | 6.2
+ | 3.1.2 | Men's under garments |  |  |  | 0.50 | 13 | 280 | 9.3000000000000007
+ | 3.1.3 | Women's outer garments |  |  |  | 6.90 | 199 | 1,420 | 6.4
+ | 3.1.4 | Women's under garments |  |  |  | 1.10 | 32 | 650 | 6.4
+ | 3.1.5 | Boys' outer garments (5-15) |  |  |  | 0.50 | 15 | 190 | 11.1
+ | 3.1.6 | Girls' outer garments (5-15) |  |  |  | 0.60 | 18 | 220 | 13.2
+ | 3.1.7 | Infants' outer garments (under 5) |  |  |  | 0.40 | 10 | 170 | 13.1
+ | 3.1.8 | Children's under garments (under 16) |  |  |  | 0.30 | 8 | 230 | 11
+Note: The commodity and service categories are not comparable with those in publications before 2001-02.
+The numbering is sequential, it does not use actual COICOP codes.
+Please see background notes for symbols and conventions used in this report.
+Table A1
+Components of household expenditure (cont.) 
+UK, financial year ending 2025
+ |  |  |  |  |  | Average weekly | Total | Recording | Percentage
+ |  |  |  |  |  | expenditure | weekly | house- | standard 
+ |  |  |  |  |  | all house- | expenditure | holds | error (full
+ |  |  |  |  |  | holds (£) | (£ million) | in sample | method)
+Commodity or service |  |  |  |  | 
+3 | Clothing & footwear (continued)
+ | 3.1.9 | Accessories |  |  |  | 0.50 | 13 | 390 | 8.6999999999999993
+ |  | 3.1.9.1 | Men's accessories |  |  | 0.20 | 6 | 150 | 12.9
+ |  | 3.1.9.2 | Women's accessories |  |  | 0.20 | 5 | 180 | 11.9
+ |  | 3.1.9.3 | Children's accessories |  |  | 0.10 | 2 | 80 | 20.5
+ |  | 3.1.9.4 | Protective head gear (crash helmets) |  |  | .. | .. | .. | ..
+ | 3.1.10 | Haberdashery, clothing materials and clothing hire |  |  |  | 0.20 | 5 | 150 | 16
+ | 3.1.11 | Dry cleaners, laundry and dyeing |  |  |  | 0.20 | 6 | 70 | 19.7
+ |  | 3.1.11.1 | Dry cleaners and dyeing |  |  | 0.20 | 4 | 50 | 23.4
+ |  | 3.1.11.2 | Laundry, launderettes |  |  | 0.1 | 2 | 20 | 39
+3.2 | Footwear |  |  |  |  | 3.30 | 96 | 790 | 5.5
+ | 3.2.1 | Footwear for men |  |  |  | 1.30 | 38 | 260 | 9.1999999999999993
+ | 3.2.2 | Footwear for women |  |  |  | 1.60 | 45 | 460 | 7.1
+ | 3.2.3 | Footwear for children (5 to 15 years) and infants (under 5) |  |  |  | 0.40 | 12 | 140 | 13
+ | 3.2.4 | Repair and hire of footwear |  |  |  | [0.00~] | [1] | 10 | 52.4
+4 | Housing(net)2, fuel & power |  |  |  |  | 118.40 | 3399 | 4,990 | 1.8
+4.0999999999999996 | Actual rentals for housing |  |  |  |  | 66.80 | 1918 | 1,420 | 2.6
+ | 4.1.1 | Gross rent |  |  |  | 66.80 | 1917 | 1,420 | 2.6
+ | 4.1.2 | less housing benefit, rebates and allowances received |  |  |  | 9.10 | 261 | 770 | 5.9
+ | 4.1.3 | Net rent3 |  |  |  | 57.70 | 1656 | 1,280 | 3.1
+ | 4.1.4 | Second dwelling - rent |  |  |  | .. | .. | .. | ..
+4.2 | Maintenance and repair of dwelling |  |  |  |  | 11.90 | 343 | 1,940 | 6.9
+ | 4.2.1 | Central heating repairs |  |  |  | 1.40 | 40 | 1,030 | 9.1999999999999993
+ | 4.2.2 | House maintenance etc. |  |  |  | 7.80 | 223 | 970 | 8.8000000000000007
+ | 4.2.3 | Paint, wallpaper, timber |  |  |  | 1.50 | 43 | 330 | 11.7
+ | 4.2.4 | Equipment hire, small materials |  |  |  | 1.30 | 38 | 300 | 26.4
+4.3 | Water supply and miscellaneous services relating to the dwelling |  |  |  |  | 12.90 | 369 | 4,740 | 2.6
+ | 4.3.1 | Water charges |  |  |  | 9.40 | 268 | 4,650 | 1.2
+ | 4.3.2 | Other regular housing payments including service charge for rent |  |  |  | 3.30 | 96 | 700 | 9.3000000000000007
+ | 4.3.3 | Refuse collection, including skip hire |  |  |  | 0.20 | 5 | 60 | 28.3
+4.4000000000000004 | Electricity, gas and other fuels |  |  |  |  | 35.90 | 1030 | 4,950 | 1
+ | 4.4.1 | Electricity |  |  |  | 20.00 | 574 | 4,940 | 1.1000000000000001
+ | 4.4.2 | Gas |  |  |  | 14.10 | 404 | 4,030 | 1.6
+ | 4.4.3 | Other fuels |  |  |  | 1.80 | 53 | 380 | 8.4
+ |  | 4.4.3.1 | Coal and coke |  |  | 0.20 | 5 | 60 | 21.1
+ |  | 4.4.3.2 | Oil for central heating |  |  | 1.40 | 40 | 260 | 9.5
+ |  | 4.4.3.3 | Paraffin, wood, peat, hot water etc. |  |  | 0.30 | 8 | 90 | 19
+5 | Household goods & services  |  |  |  |  | 40.60 | 1165 | 4,620 | 3.9
+5.0999999999999996 | Furniture and furnishings, carpets and other floor coverings |  |  |  |  | 21.70 | 624 | 1,850 | 5.9
+ | 5.1.1 | Furniture and furnishings |  |  |  | 18.00 | 518 | 1,650 | 6.4
+ |  | 5.1.1.1 | Furniture |  |  | 16.50 | 473 | 1,170 | 6.9
+ |  | 5.1.1.2 | Fancy, decorative goods |  |  | 0.90 | 27 | 650 | 9
+ |  | 5.1.1.3 | Garden furniture |  |  | 0.60 | 18 | 40 | 30.4
+ | 5.1.2 | Floor coverings |  |  |  | 3.70 | 106 | 470 | 9.8000000000000007
+ |  | 5.1.2.1 | Soft floor coverings |  |  | 3.40 | 96 | 450 | 9.6999999999999993
+ |  | 5.1.2.2 | Hard floor coverings |  |  | 0.30 | 10 | 30 | 44.6
+5.2 | Household textiles |  |  |  |  | 2.40 | 70 | 970 | 10.7
+ | 5.2.1 | Bedroom textiles, including duvets and pillows |  |  |  | 1.30 | 38 | 380 | 15.6
+ | 5.2.2 | Other household textiles, including cushions, towels, curtains |  |  |  | 1.10 | 32 | 970 | 14.4
+Note: The commodity and service categories are not comparable with those in publications before 2001-02.
+The numbering is sequential, it does not use actual COICOP codes.
+Please see background notes for symbols and conventions used in this report.
+2 Excluding mortgage interest payments, council tax and NI rates. Mortgage interest payments can be found in category 13.
+3 The figure included in total expenditure is net rent as opposed to gross rent.
+Table A1
+Components of household expenditure (cont.) 
+UK, financial year ending 2025
+ |  |  |  |  |  | Average weekly | Total | Recording | Percentage
+ |  |  |  |  |  | expenditure | weekly | house- | standard 
+ |  |  |  |  |  | all house- | expenditure | holds | error (full
+ |  |  |  |  |  | holds (£) | (£ million) | in sample | method)
+Commodity or service |  |  |  |  | 
+5 | Household goods & services (continued) 
+5.3 | Household appliances |  |  |  |  | 4.00 | 114 | 420 | 14.8
+ | 5.3.1 | Gas cookers |  |  |  | .. | .. | .. | ..
+ | 5.3.2 | Electric cookers, combined gas/electric cookers |  |  |  | .. | .. | .. | ..
+ | 5.3.3 | Clothes washing machines and drying machines |  |  |  | 0.40 | 12 | 40 | 31.1
+ | 5.3.4 | Refrigerators, freezers and fridge-freezers |  |  |  | 0.40 | 10 | 30 | 28.2
+ | 5.3.5 | Other major electrical appliances, dishwashers, micro-waves
+ |  | vacuum cleaners, heaters etc. |  |  |  | 1.60 | 45 | 160 | 31.3
+ | 5.3.6 | Fire extinguisher, water softener, safes etc |  |  |  | .. | .. | .. | ..
+ | 5.3.7 | Small electric household appliances, excluding hairdryers |  |  |  | 0.90 | 25 | 150 | 20.2
+ | 5.3.8 | Repairs to gas and electrical appliances and spare parts |  |  |  | 0.60 | 18 | 50 | 29.6
+ | 5.3.9 | Rental/hire of major household appliances |  |  |  | .. | .. | .. | ..
+5.4 | Glassware, tableware and household utensils |  |  |  |  | 2.00 | 57 | 1,430 | 5
+ | 5.4.1 | Glassware, china, pottery, cutlery and silverware |  |  |  | 0.60 | 16 | 520 | 8
+ | 5.4.2 | Kitchen and domestic utensils |  |  |  | 0.80 | 24 | 830 | 7.8
+ | 5.4.3 | Repair of glassware, tableware and household utensils |  |  |  | .. | .. | .. | ..
+ | 5.4.4 | Storage and other durable household articles |  |  |  | 0.60 | 17 | 480 | 8.9
+5.5 | Tools and equipment for house and garden |  |  |  |  | 2.80 | 79 | 1,270 | 7.7
+ | 5.5.1 | Electrical tools |  |  |  | 0.40 | 13 | 60 | 27.9
+ | 5.5.2 | Garden tools, equipment and accessories e.g. lawn mowers etc. |  |  |  | 0.50 | 14 | 200 | 19.600000000000001
+ | 5.5.3 | Small tools |  |  |  | 0.40 | 13 | 290 | 12.6
+ | 5.5.4 | Door, electrical and other fittings |  |  |  | 0.70 | 19 | 310 | 17.3
+ | 5.5.5 | Electrical consumables |  |  |  | 0.70 | 21 | 700 | 7.7
+5.6 | Goods and services for routine household maintenance |  |  |  |  | 7.70 | 221 | 4,290 | 6.7
+ | 5.6.1 | Cleaning materials |  |  |  | 3.00 | 86 | 3,220 | 2.6
+ |  | 5.6.1.1 | Detergents, washing-up liquid, washing powder |  |  | 1.20 | 34 | 1,880 | 3.4
+ |  | 5.6.1.2 | Disinfectants, polishes, other cleaning materials etc. |  |  | 1.80 | 52 | 2,660 | 3.2
+ | 5.6.2 | Household goods and hardware |  |  |  | 2.10 | 59 | 3,510 | 4
+ |  | 5.6.2.1 | Kitchen disposables |  |  | 1.20 | 35 | 3,160 | 3.2
+ |  | 5.6.2.2 | Household hardware and appliances, matches |  |  | 0.40 | 11 | 550 | 9.3000000000000007
+ |  | 5.6.2.3 | Kitchen gloves, cloths etc. |  |  | 0.20 | 5 | 670 | 6
+ |  | 5.6.2.4 | Pins, needles, tape measures, nails, nuts and bolts etc. |  |  | 0.30 | 9 | 330 | 20.100000000000001
+ | 5.6.3 | Domestic services, carpet cleaning, hire/repair of furniture/furnishings |  |  |  | 2.60 | 76 | 520 | 18.8
+ |  | 5.6.3.1 | Domestic services, including cleaners, gardeners, au pairs |  |  | 2.10 | 60 | 250 | 23.2
+ |  | 5.6.3.2 | Carpet cleaning, ironing service, window cleaner |  |  | 0.50 | 16 | 320 | 12
+ |  | 5.6.3.3 | Hire/repair of household furniture and furnishings |  |  | .. | .. | .. | ..
+6 | Health |  |  |  |  | 11.90 | 340 | 2,800 | 5.8
+6.1 | Medical products, appliances and equipment |  |  |  |  | 5.60 | 160 | 2,600 | 7.2
+ | 6.1.1 | Medicines, prescriptions and healthcare products |  |  |  | 3.30 | 94 | 2,420 | 6.1
+ |  | 6.1.1.1 | NHS prescription charges and payments |  |  | 0.30 | 9 | 200 | 9
+ |  | 6.1.1.2 | Medicines and medical goods (not NHS) |  |  | 2.40 | 70 | 2,220 | 6.5
+ |  | 6.1.1.3 | Other medical products (e.g. plasters, condoms, hot water bottle etc.) |  |  | 0.30 | 8 | 370 | 9.1999999999999993
+ |  | 6.1.1.4 | Non-optical appliances and equipment (e.g. wheelchairs, batteries
+ |  |  | for hearing aids, shoe build-up) |  |  | 0.30 | 8 | 50 | 42.6
+ | 6.1.2 | Spectacles, lenses, accessories and repairs |  |  |  | 2.30 | 66 | 420 | 14.6
+ |  | 6.1.2.1 | Purchase of spectacles, lenses, prescription sunglasses |  |  | 2.20 | 65 | 360 | 14.9
+ |  | 6.1.2.2 | Accessories/repairs to spectacles/lenses |  |  | 0.00~ | 1 | 70 | 25.3
+6.2 | Hospital services |  |  |  |  | 6.30 | 181 | 550 | 8.6
+ | 6.2.1 | Out patient services |  |  |  | 5.60 | 162 | 540 | 8.1999999999999993
+ |  | 6.2.1.1 | NHS medical, optical, dental and medical auxiliary services |  |  | 1.10 | 30 | 170 | 14
+ |  | 6.2.1.2 | Private medical, optical, dental and medical auxiliary services |  |  | 4.40 | 126 | 390 | 9.1
+ |  | 6.2.1.3 | Other services |  |  | .. | .. | .. | ..
+ | 6.2.2 | In-patient hospital services |  |  |  | .. | .. | .. | ..
+Note: The commodity and service categories are not comparable with those in publications before 2001-02.
+The numbering is sequential, it does not use actual COICOP codes.
+Please see background notes for symbols and conventions used in this report.
+Table A1
+Components of household expenditure (cont.) 
+UK, financial year ending 2025
+ |  |  |  |  |  | Average weekly | Total | Recording | Percentage
+ |  |  |  |  |  | expenditure | weekly | house- | standard 
+ |  |  |  |  |  | all house- | expenditure | holds | error (full
+ |  |  |  |  |  | holds (£) | (£ million) | in sample | method)
+Commodity or service |  |  |  |  | 
+7 | Transport |  |  |  |  | 96.40 | 2768 | 4,440 | 2.6
+7.1 | Purchase of vehicles |  |  |  |  | 37.70 | 1081 | 1,180 | 6
+ | 7.1.1 | Purchase of new cars and vans |  |  |  | 9.50 | 273 | 260 | 12
+ |  | 7.1.1.1 | Outright purchases |  |  | 3.50 | 100 | 50 | 16.7
+ |  | 7.1.1.2 | Loan/Hire Purchase of new car/van |  |  | 6.00 | 172 | 210 | 16.100000000000001
+ | 7.1.2 | Purchase of second hand cars or vans |  |  |  | 27.40 | 787 | 930 | 7
+ |  | 7.1.2.1 | Outright purchases |  |  | 14.80 | 425 | 400 | 9.3000000000000007
+ |  | 7.1.2.2 | Loan/Hire Purchase of second hand car/van |  |  | 12.60 | 362 | 570 | 9.8000000000000007
+ | 7.1.3 | Purchase of motorcycles |  |  |  | 0.80 | 22 | 40 | 48.9
+ |  | 7.1.3.1 | Outright purchases of new or second hand motorcycles |  |  | .. | .. | .. | ..
+ |  | 7.1.3.2 | Loan/Hire Purchase of new or second hand motorcycles |  |  | .. | .. | .. | ..
+ |  | 7.1.3.3 | Purchase of bicycles and other vehicles |  |  | .. | .. | .. | ..
+7.2 | Operation of personal transport |  |  |  |  | 33.70 | 969 | 3,810 | 2.2999999999999998
+ | 7.2.1 | Spares and accessories |  |  |  | 2.80 | 80 | 320 | 11.5
+ |  | 7.2.1.1 | Car/van accessories and fittings |  |  | 0.30 | 10 | 80 | 50.5
+ |  | 7.2.1.2 | Car/van spare parts |  |  | 2.00 | 59 | 200 | 11
+ |  | 7.2.1.3 | Motorcycle accessories and spare parts |  |  | .. | .. | .. | ..
+ |  | 7.2.1.4 | Bicycle accessories, repairs and other costs |  |  | .. | .. | .. | ..
+ | 7.2.2 | Petrol, diesel and other motor oils |  |  |  | 18.40 | 529 | 2,830 | 2.1
+ |  | 7.2.2.1 | Petrol |  |  | 11.90 | 340 | 2,060 | 2.6
+ |  | 7.2.2.2 | Diesel oil |  |  | 6.50 | 186 | 1,060 | 3.9
+ |  | 7.2.2.3 | Other motor oils |  |  | 0.10 | 2 | 50 | 19.3
+ | 7.2.3 | Repairs and servicing |  |  |  | 9.60 | 275 | 2,870 | 4.5999999999999996
+ |  | 7.2.3.1 | Car or van repairs, servicing and other work |  |  | 9.50 | 273 | 2,860 | 4.5999999999999996
+ |  | 7.2.3.2 | Motorcycle repairs and servicing |  |  | 0.10 | 2 | 40 | 24.3
+ | 7.2.4 | Other motoring costs |  |  |  | 3.00 | 85 | 1,600 | 7.1
+ |  | 7.2.4.1 | Motoring organisation subscription (e.g. AA and RAC) |  |  | 0.50 | 14 | 550 | 17.7
+ |  | 7.2.4.2 | Garage rent, other costs (excluding fines), car washing etc. |  |  | 0.80 | 22 | 220 | 13.7
+ |  | 7.2.4.3 | Parking fees, tolls, and permits (excluding motoring fines) |  |  | 1.10 | 32 | 920 | 7.5
+ |  | 7.2.4.4 | Driving lessons |  |  | 0.40 | 12 | 30 | 28
+ |  | 7.2.4.5 | Anti-freeze, battery water, cleaning materials |  |  | 0.20 | 4 | 240 | 12.5
+7.3 | Transport services |  |  |  |  | 25.00 | 719 | 2,330 | 3.8
+ | 7.3.1 | Rail and tube fares |  |  |  | 4.00 | 115 | 770 | 7.6
+ |  | 7.3.1.1 | Season tickets |  |  | 0.60 | 17 | 180 | 23.8
+ |  | 7.3.1.2 | Other than season tickets |  |  | 3.40 | 98 | 630 | 7.8
+ | 7.3.2 | Bus and coach fares |  |  |  | 1.30 | 37 | 590 | 7.6
+ |  | 7.3.2.1 | Season tickets |  |  | 0.40 | 11 | 100 | 12.7
+ |  | 7.3.2.2 | Other than season tickets |  |  | 0.90 | 25 | 520 | 8.1
+ | 7.3.3 | Combined fares |  |  |  | 0.20 | 5 | 30 | 29.3
+ |  | 7.3.3.1 | Combined fares other than season tickets |  |  | [0.10] | [2] | 20 | 36.6
+ |  | 7.3.3.2 | Combined fares season tickets |  |  | [0.10] | [3] | 10 | 47
+ | 7.3.4 | Other travel and transport |  |  |  | 19.60 | 563 | 1,710 | 4.4000000000000004
+ |  | 7.3.4.1 | Air fares (within UK) |  |  | 0.40 | 13 | 120 | 16.100000000000001
+ |  | 7.3.4.2 | Air fares (international) |  |  | 9.20 | 264 | 620 | 6.8
+ |  | 7.3.4.3 | School travel |  |  | [0.00~] | [1] | 10 | 35
+ |  | 7.3.4.4 | Taxis and hired cars with drivers |  |  | 1.40 | 40 | 350 | 8.1999999999999993
+ |  | 7.3.4.5 | Other personal travel and transport services |  |  | 0.60 | 16 | 600 | 21.3
+ |  | 7.3.4.6 | Hire of self-drive cars, vans, bicycles |  |  | 0.80 | 22 | 40 | 24.6
+ |  | 7.3.4.7 | Car leasing |  |  | 6.90 | 199 | 410 | 6.6
+ |  | 7.3.4.8 | Water travel, ferries and season tickets |  |  | 0.30 | 8 | 40 | 41
+Note: The commodity and service categories are not comparable with those in publications before 2001-02.
+The numbering is sequential, it does not use actual COICOP codes.
+Please see background notes for symbols and conventions used in this report.
+Table A1
+Components of household expenditure (cont.) 
+UK, financial year ending 2025
+ |  |  |  |  |  | Average weekly | Total | Recording | Percentage
+ |  |  |  |  |  | expenditure | weekly | house- | standard 
+ |  |  |  |  |  | all house- | expenditure | holds | error (full
+ |  |  |  |  |  | holds (£) | (£ million) | in sample | method)
+Commodity or service |  |  |  |  | 
+8 | Communication4 |  |  |  |  | 22.40 | 642 | 4,900 | 1.4
+8.1 | Postal services |  |  |  |  | 0.60 | 17 | 600 | 8.1999999999999993
+8.1999999999999993 | Telephone and telefax equipment |  |  |  |  | 1.20 | 34 | 190 | 19.399999999999999
+ | 8.2.1 | Telephone purchase |  |  |  | [0.00~] | [1] | 10 | 33.299999999999997
+ | 8.2.2 | Mobile phone purchase |  |  |  | 1.20 | 33 | 180 | 19.899999999999999
+ | 8.2.3 | Answering machine, fax machine, modem purchase |  |  |  | : | : | : | :
+8.3000000000000007 | Telephone and telefax services |  |  |  |  | 9.20 | 263 | 4,150 | 1.6
+ | 8.3.1 | Telephone account (excluding combined payments)5 |  |  |  | 0.40 | 10 | 270 | 9
+ | 8.3.2 | Telephone coin and other payments |  |  |  | .. | .. | .. | ..
+ | 8.3.3 | Mobile phone account (excluding combined payments)6 |  |  |  | 8.70 | 250 | 4,030 | 1.7
+ | 8.3.4 | Mobile phone - other payments |  |  |  | 0.10 | 3 | 70 | 18.600000000000001
+8.4 | Internet subscription fees (ex. combined packages)7 |  |  |  |  | 2.70 | 77 | 1,610 | 2.6
+8.5 | Combined telecom services8 |  |  |  |  | 8.70 | 251 | 2,980 | 1.8
+9 | Recreation & culture |  |  |  |  | 82.10 | 2357 | 4,890 | 2.9
+9.1 | Audio-visual, photographic and information processing equipment |  |  |  |  | 3.90 | 111 | 610 | 9.4
+ | 9.1.1 | Audio equipment and accessories, CD players |  |  |  | 0.90 | 25 | 250 | 14.2
+ |  | 9.1.1.1 | Audio equipment, CD players including in car |  |  | 0.30 | 8 | 30 | 35.5
+ |  | 9.1.1.2 | Audio accessories e.g. tapes, headphones etc. |  |  | 0.60 | 17 | 230 | 13.2
+ | 9.1.2 | TV, video and computers |  |  |  | 2.60 | 74 | 370 | 12.1
+ |  | 9.1.2.1 | Purchase of TV and digital decoder |  |  | 0.90 | 25 | 40 | 26.9
+ |  | 9.1.2.2 | Satellite dish purchase and installation |  |  | : | : | : | :
+ |  | 9.1.2.3 | Cable TV connection |  |  | : | : | : | :
+ |  | 9.1.2.4 | Video recorder |  |  | .. | .. | .. | ..
+ |  | 9.1.2.5 | DVD player/recorder |  |  | .. | .. | .. | ..
+ |  | 9.1.2.6 | Blank, pre-recorded video cassettes, DVDs |  |  | 0.10 | 3 | 70 | 20.7
+ |  | 9.1.2.7 | Personal computers, printers and calculators |  |  | 1.50 | 42 | 250 | 14.4
+ |  | 9.1.2.8 | Spare parts for TV, video, audio |  |  | [0.00~] | [1] | 20 | 34.6
+ |  | 9.1.2.9 | Repair of audio-visual, photographic and information processing |  |  | .. | .. | .. | ..
+ | 9.1.3 | Photographic, cine and optical equipment |  |  |  | 0.40 | 12 | 50 | 31.9
+ |  | 9.1.3.1 | Photographic and cine equipment |  |  | 0.40 | 10 | 40 | 36.299999999999997
+ |  | 9.1.3.2 | Camera films |  |  | .. | .. | .. | ..
+ |  | 9.1.3.3 | Optical instruments, binoculars, telescopes, microscopes |  |  | .. | .. | .. | ..
+9.1999999999999993 | Other major durables for recreation and culture |  |  |  |  | 3.20 | 93 | 120 | 19.7
+ | 9.2.1 | Purchase of boats, trailers and horses |  |  |  | .. | .. | .. | ..
+ | 9.2.2 | Purchase of caravans, mobile homes (including decoration) |  |  |  | 1.10 | 31 | 30 | 34
+ | 9.2.3 | Accessories for boats, horses, caravans and motor caravans |  |  |  | .. | .. | .. | ..
+ | 9.2.4 | Musical instruments (purchase and hire) |  |  |  | 0.3 | 10 | 20 | 47.9
+ | 9.2.5 | Major durables for indoor recreation  |  |  |  | .. | .. | .. | ..
+ | 9.2.6 | Maintenance and repair of other major durables |  |  |  | 0.40 | 12 | 50 | 28.4
+ | 9.2.7 | Purchase of motor caravan (new and second-hand) - outright purchase |  |  |  | [1.10] | [31] | 10 | 39.700000000000003
+ | 9.2.8 | Purchase of motor caravan (new and second-hand) - loan/HP |  |  |  | .. | .. | .. | ..
+9.3000000000000007 | Other recreational items and equipment, gardens and pets |  |  |  |  | 14.80 | 424 | 3,380 | 3.4
+ | 9.3.1 | Games, toys and hobbies |  |  |  | 2.70 | 77 | 1,120 | 7.2
+ | 9.3.2 | Computer software and games |  |  |  | 0.90 | 25 | 280 | 14.1
+ |  | 9.3.2.1 | Computer software and game cartridges |  |  | 0.60 | 17 | 260 | 11.2
+ |  | 9.3.2.2 | Computer games consoles |  |  | 0.30 | 8 | 30 | 36.6
+ | 9.3.3 | Equipment for sport, camping and open-air recreation |  |  |  | 1.10 | 32 | 310 | 13
+ | 9.3.4 | Horticultural goods, garden equipment and plants etc. |  |  |  | 3.30 | 95 | 1,610 | 6.3
+ |  | 9.3.4.1 | BBQ and swings |  |  | 0.20 | 5 | 30 | 55.5
+ |  | 9.3.4.2 | Plants, flowers, seeds, fertilisers, insecticides |  |  | 2.80 | 81 | 1,530 | 5.6
+ |  | 9.3.4.3 | Garden decorative |  |  | 0.30 | 7 | 100 | 25.5
+ |  | 9.3.4.4 | Artificial flowers, pot pourri |  |  | 0.00~ | 1 | 70 | 17.7
+ | 9.3.5 | Pets and pet food |  |  |  | 6.80 | 196 | 1,980 | 5.0999999999999996
+ |  | 9.3.5.1 | Pet food |  |  | 3.40 | 98 | 1,770 | 4
+ |  | 9.3.5.2 | Pet purchase and accessories |  |  | 1.20 | 34 | 670 | 10.6
+ |  | 9.3.5.3 | Veterinary and other services for pets identified separately |  |  | 2.20 | 64 | 310 | 10.6
+Note: The commodity and service categories are not comparable with those in publications before 2001-02.
+The numbering is sequential, it does not use actual COICOP codes.
+Please see background notes for symbols and conventions used in this report.
+4 Changes to the questionnaire in FYE 2019 has resulted in the COICOP division “Communication” not being directly comparable with previous years. 
+  Please see the technical report for more information.
+5 For FYE 2019 onwards, telephone payments made as part of a combined bill are excluded from this category and included in 8.5 instead.
+6 For FYE 2019 onwards, mobile phone payments made as part of a combined bill are excluded from this category and included in 8.5 instead.
+7 For FYE 2019 onwards, internet subscription fee payments made as part of a combined bill are excluded from this category and included in 8.5 instead.
+8 For FYE 2019 onwards, this encompasses all telecoms bills that include more than one service. Due to the nature of combined packages, this also includes 
+  packages that include television services. Television services reported as single bills are included in 9.4.3.
+Table A1
+Components of household expenditure (cont.) 
+UK, financial year ending 2025
+ |  |  |  |  |  | Average weekly | Total | Recording | Percentage
+ |  |  |  |  |  | expenditure | weekly | house- | standard 
+ |  |  |  |  |  | all house- | expenditure | holds | error (full
+ |  |  |  |  |  | holds (£) | (£ million) | in sample | method)
+Commodity or service |  |  |  |  | 
+9 | Recreation & culture (continued)
+9.4 | Recreational and cultural services |  |  |  |  | 20.80 | 598 | 4,730 | 3.5
+ | 9.4.1 | Sports admissions, subscriptions, leisure class fees and equipment hire |  |  |  | 8.80 | 254 | 1,760 | 6.7
+ |  | 9.4.1.1 | Spectator sports: admission charges |  |  | 0.90 | 25 | 120 | 31.7
+ |  | 9.4.1.2 | Participant sports (excluding subscriptions) |  |  | 1.60 | 45 | 520 | 12.3
+ |  | 9.4.1.3 | Subscriptions to sports and social clubs |  |  | 3.20 | 93 | 990 | 10.6
+ |  | 9.4.1.4 | Leisure class fees |  |  | 3.10 | 89 | 630 | 7.5
+ |  | 9.4.1.5 | Hire of equipment for sport and open air recreation |  |  | [0.00~] | [1] | 20 | 46.4
+ | 9.4.2 | Cinema, theatre and museums etc. |  |  |  | 2.50 | 73 | 530 | 9.6
+ |  | 9.4.2.1 | Cinemas |  |  | 0.40 | 10 | 190 | 11.3
+ |  | 9.4.2.2 | Live entertainment: theatre, concerts, shows |  |  | 1.60 | 45 | 200 | 14.1
+ |  | 9.4.2.3 | Museums, zoological gardens, theme parks, houses and gardens |  |  | 0.60 | 18 | 200 | 11.6
+ | 9.4.3 | TV, video, satellite rental, cable subscriptions and TV licences |  |  |  | 6.50 | 186 | 4,610 | 1.6
+ |  | 9.4.3.1 | TV licences |  |  | 2.50 | 72 | 4,250 | 0.9
+ |  | 9.4.3.2 | Satellite subscriptions (excluding combined packages)9 |  |  | 1.50 | 44 | 540 | 5.5
+ |  | 9.4.3.3 | Rent for TV/Satellite/VCR (excluding combined packages)10 |  |  | .. | .. | .. | ..
+ |  | 9.4.3.4 | Cable subscriptions (excluding combined packages)11 |  |  | 0.20 | 5 | 170 | 12.7
+ |  | 9.4.3.5 | TV slot meter payments |  |  | .. | .. | .. | ..
+ |  | 9.4.3.6 | Video, cassette and CD hire, including online entertainment packages |  |  | 2.20 | 63 | 2,200 | 2.7
+ | 9.4.4 | Miscellaneous entertainments |  |  |  | 1.60 | 45 | 920 | 7.7
+ |  | 9.4.4.1 | Admissions to clubs, dances, discos, bingo |  |  | 0.50 | 15 | 220 | 13.1
+ |  | 9.4.4.2 | Social events and gatherings |  |  | 0.20 | 6 | 80 | 19.399999999999999
+ |  | 9.4.4.3 | Subscriptions for leisure activities and other subscriptions |  |  | 0.80 | 24 | 720 | 9.8000000000000007
+ | 9.4.5 | Development of film, deposit for film development, passport
+ |  | photos, holiday and school photos |  |  |  | 0.20 | 4 | 80 | 21.7
+ | 9.4.6 | Gambling payments |  |  |  | 1.30 | 36 | 910 | 7.8
+ |  | 9.4.6.1 | Football pools stakes |  |  | .. | .. | .. | ..
+ |  | 9.4.6.2 | Bingo stakes excluding admission |  |  | 0.10 | 2 | 30 | 26.4
+ |  | 9.4.6.3 | Lottery  |  |  | 0.80 | 23 | 780 | 5.4
+ |  | 9.4.6.4 | Bookmaker, tote, other betting stakes |  |  | 0.40 | 10 | 160 | 22.9
+9.5 | Newspapers, books and stationery |  |  |  |  | 4.00 | 114 | 2,960 | 3.4
+ | 9.5.1 | Books |  |  |  | 1.00 | 30 | 720 | 6.3
+ | 9.5.2 | Stationery, diaries, address books, art materials |  |  |  | 0.80 | 24 | 950 | 7
+ | 9.5.3 | Cards, calendars, posters and other printed matter |  |  |  | 1.00 | 28 | 1,610 | 4.8
+ | 9.5.4 | Newspapers |  |  |  | 0.70 | 21 | 860 | 6.7
+ | 9.5.5 | Magazines and periodicals |  |  |  | 0.40 | 11 | 760 | 6.2
+9.6 | Package holidays12 |  |  |  |  | 35.40 | 1016 | 1,070 | 5.0999999999999996
+ | 9.6.1 | Package holidays - UK |  |  |  | 2.10 | 59 | 190 | 11.7
+ | 9.6.2 | Package holidays - abroad |  |  |  | 33.30 | 957 | 930 | 5.3
+10 | Education |  |  |  |  | 8.70 | 250 | 260 | 12.9
+10.1 | Education fees |  |  |  |  | 8.20 | 237 | 200 | 13.5
+ | 10.1.1 | Nursery and primary education |  |  |  | .. | .. | .. | ..
+ | 10.1.2 | Secondary education |  |  |  | .. | .. | .. | ..
+ | 10.1.3 | Sixth form college/college education |  |  |  | .. | .. | .. | ..
+ | 10.1.4 | University education |  |  |  | .. | .. | .. | ..
+ | 10.1.5 | Other education |  |  |  | .. | .. | .. | ..
+10.199999999999999 | Payments for school trips, other ad-hoc expenditure |  |  |  |  | 0.50 | 14 | 70 | 35.4
+ | 10.2.1 | Nursery and primary education |  |  |  | .. | .. | .. | ..
+ | 10.2.2 | Secondary education |  |  |  | .. | .. | .. | ..
+ | 10.2.3 | Sixth form college/college education |  |  |  | .. | .. | .. | ..
+ | 10.2.4 | University education |  |  |  | .. | .. | .. | ..
+ | 10.2.5 | Other education |  |  |  | .. | .. | .. | ..
+Note: The commodity and service categories are not comparable with those in publications before 2001-02.
+The numbering is sequential, it does not use actual COICOP codes.
+Please see background notes for symbols and conventions used in this report.
+9 For FYE 2019 onwards, satellite payments made as part of a combined bill are excluded from this category and included in 8.5 instead.
+10 For FYE 2019 onwards, rent for TV/satellite/VCR payments made as part of a combined bill are excluded from this category and included in 8.5 instead.
+11 For FYE 2019 onwards, cable subscription payments made as part of a combined bill are excluded from this category and included in 8.5 instead.
+12 Recording of expenditure on package holidays was changed from 2011.
+Table A1
+Components of household expenditure (cont.) 
+UK, financial year ending 2025
+ |  |  |  |  |  | Average weekly | Total | Recording | Percentage
+ |  |  |  |  |  | expenditure | weekly | house- | standard 
+ |  |  |  |  |  | all house- | expenditure | holds | error (full
+ |  |  |  |  |  | holds (£) | (£ million) | in sample | method)
+Commodity or service |  |  |  |  | 
+11 | Restaurants & hotels |  |  |  |  | 49.20 | 1413 | 3,950 | 2.7
+11.1 | Catering services |  |  |  |  | 34.60 | 992 | 3,750 | 2.7
+ | 11.1.1 | Restaurant and café meals |  |  |  | 17.80 | 511 | 2,940 | 3.2
+ | 11.1.2 | Alcoholic drinks (away from home) |  |  |  | 6.70 | 194 | 1,590 | 4.9000000000000004
+ | 11.1.3 | Take away meals eaten at home |  |  |  | 4.70 | 135 | 1,370 | 4.0999999999999996
+ | 11.1.4 | Other take-away and snack food |  |  |  | 4.20 | 119 | 2,010 | 3.7
+ |  | 11.1.4.1 | Hot and cold food |  |  | 3.20 | 91 | 1,770 | 4
+ |  | 11.1.4.2 | Confectionery |  |  | 0.20 | 6 | 500 | 7.2
+ |  | 11.1.4.3 | Ice cream |  |  | 0.20 | 5 | 270 | 10.6
+ |  | 11.1.4.4 | Soft drinks |  |  | 0.60 | 17 | 1,130 | 4.9000000000000004
+ | 11.1.5 | Contract catering (food) |  |  |  | 0.2 | 7 | 20 | 40.200000000000003
+ | 11.1.6 | Canteens |  |  |  | 0.90 | 27 | 450 | 7.1
+ |  | 11.1.6.1 | School meals |  |  | 0.60 | 17 | 240 | 8.5
+ |  | 11.1.6.2 | Meals bought and eaten at the workplace |  |  | 0.30 | 10 | 250 | 11
+11.2 | Accommodation services |  |  |  |  | 14.60 | 420 | 1,520 | 5
+ | 11.2.1 | Holiday in the UK |  |  |  | 7.60 | 218 | 1,220 | 4.8
+ | 11.2.2 | Holiday abroad |  |  |  | 6.80 | 195 | 430 | 9.4
+ | 11.2.3 | Room hire |  |  |  | 0.30 | 7 | 30 | 32.1
+12 | Miscellaneous goods and services |  |  |  |  | 49.80 | 1430 | 4,880 | 2.2000000000000002
+12.1 | Personal care |  |  |  |  | 13.20 | 379 | 4,150 | 2.7
+ | 12.1.1 | Hairdressing, beauty treatment |  |  |  | 4.40 | 127 | 880 | 5.5
+ | 12.1.2 | Toilet paper |  |  |  | 1.00 | 28 | 1,690 | 3.3
+ | 12.1.3 | Toiletries and soap |  |  |  | 2.60 | 76 | 3,330 | 2.2999999999999998
+ |  | 12.1.3.1 | Toiletries (disposable including tampons, lipsyl, toothpaste etc.) |  |  | 1.60 | 46 | 2,820 | 2.5
+ |  | 12.1.3.2 | Bar of soap, liquid soap, shower gel etc. |  |  | 0.50 | 14 | 1,370 | 4.9000000000000004
+ |  | 12.1.3.3 | Toilet requisites (durable including razors, hairbrushes, toothbrushes etc.) |  |  | 0.50 | 15 | 920 | 4.9000000000000004
+ | 12.1.4 | Baby toiletries and accessories (disposable) |  |  |  | 0.50 | 14 | 730 | 7
+ | 12.1.5 | Hair products, cosmetics and electrical appliances for personal care |  |  |  | 4.70 | 135 | 2,380 | 3.8
+ |  | 12.1.5.1 | Hair products |  |  | 1.00 | 29 | 1,230 | 4.7
+ |  | 12.1.5.2 | Cosmetics and related accessories |  |  | 3.40 | 98 | 1,860 | 4.4000000000000004
+ |  | 12.1.5.3 | Electrical appliances for personal care, including hairdryers, shavers etc. |  |  | 0.30 | 8 | 90 | 19.7
+12.2 | Personal effects  |  |  |  |  | 3.50 | 101 | 880 | 14.1
+ | 12.2.1 | Jewellery, clocks and watches and other personal effects |  |  |  | 2.20 | 63 | 620 | 17.3
+ | 12.2.2 | Leather and travel goods (excluding baby items) |  |  |  | 0.80 | 24 | 270 | 17.899999999999999
+ | 12.2.3 | Sunglasses (non-prescription) |  |  |  | 0.10 | 3 | 60 | 26.6
+ | 12.2.4 | Baby equipment (excluding prams and pushchairs) |  |  |  | 0.1 | 3 | 20 | 31.9
+ | 12.2.5 | Prams, pram accessories and pushchairs |  |  |  | [0.10] | [4] | 10 | 49
+ | 12.2.6 | Repairs to personal goods |  |  |  | [0.20] | [5] | 20 | 52.5
+12.3 | Social protection |  |  |  |  | 2.50 | 71 | 120 | 17.7
+ | 12.3.1 | Residential homes |  |  |  | .. | .. | .. | ..
+ | 12.3.2 | Home help |  |  |  | .. | .. | .. | ..
+ | 12.3.3 | Nursery, crèche, playschools |  |  |  | 0.70 | 20 | 30 | 25.9
+ | 12.3.4 | Child care payments |  |  |  | 0.90 | 27 | 70 | 31.8
+Note: The commodity and service categories are not comparable with those in publications before 2001-02.
+The numbering is sequential, it does not use actual COICOP codes.
+Please see background notes for symbols and conventions used in this report.
+Table A1
+Components of household expenditure (cont.) 
+UK, financial year ending 2025
+ |  |  |  |  |  | Average weekly | Total | Recording | Percentage
+ |  |  |  |  |  | expenditure | weekly | house- | standard 
+ |  |  |  |  |  | all house- | expenditure | holds | error (full
+ |  |  |  |  |  | holds (£) | (£ million) | in sample | method)
+Commodity or service |  |  |  |  | 
+12 | Miscellaneous goods and services (continued)
+12.4 | Insurance |  |  |  |  | 25.10 | 720 | 4,530 | 2.2000000000000002
+ | 12.4.1 | Household insurances |  |  |  | 6.30 | 181 | 3,950 | 2.9
+ |  | 12.4.1.1 | Structure insurance |  |  | 3.10 | 88 | 3,340 | 3.6
+ |  | 12.4.1.2 | Contents insurance |  |  | 2.70 | 78 | 3,740 | 3
+ |  | 12.4.1.3 | Insurance for household appliances13 |  |  | 0.50 | 15 | 540 | 8.6
+ | 12.4.2 | Medical insurance premiums14 |  |  |  | 3.40 | 98 | 990 | 7.2
+ | 12.4.3 | Vehicle insurance including boat insurance |  |  |  | 14.40 | 412 | 3,950 | 2.5
+ |  | 12.4.3.1 | Vehicle insurance |  |  | 14.30 | 411 | 3,950 | 2.5
+ |  | 12.4.3.2 | Boat insurance (not home) |  |  | .. | .. | .. | ..
+ | 12.4.4 | Non-package holiday, other travel insurance15 |  |  |  | 1.00 | 28 | 1,220 | 6.6
+12.5 | Other services |  |  |  |  | 5.50 | 159 | 1,710 | 8.1999999999999993
+ | 12.5.1 | Moving house |  |  |  | 2.50 | 71 | 250 | 11.2
+ |  | 12.5.1.1 | Moving and storage of furniture |  |  | 0.50 | 16 | 150 | 12.9
+ |  | 12.5.1.2 | Property transaction - purchase and sale |  |  | 0.80 | 24 | 60 | 19.100000000000001
+ |  | 12.5.1.3 | Property transaction - sale only |  |  | 0.3 | 8 | 20 | 28.1
+ |  | 12.5.1.4 | Property transaction - purchase only |  |  | 0.60 | 17 | 50 | 23.4
+ |  | 12.5.1.5 | Property transaction - other payments |  |  | 0.20 | 5 | 50 | 23.9
+ | 12.5.2 | Bank, building society, post office, credit card charges |  |  |  | 0.70 | 20 | 1,140 | 7.8
+ |  | 12.5.2.1 | Bank and building society charges |  |  | 0.50 | 14 | 1,010 | 4.7
+ |  | 12.5.2.2 | Bank and Post Office counter charges |  |  | .. | .. | .. | ..
+ |  | 12.5.2.3 | Annual standing charge for credit cards |  |  | 0.20 | 5 | 220 | 15.3
+ |  | 12.5.2.4 | Commission travellers' cheques and currency |  |  | .. | .. | .. | ..
+ | 12.5.3 | Other services and professional fees |  |  |  | 2.40 | 68 | 610 | 15.6
+ |  | 12.5.3.1 | Other professional fees including court fines |  |  | 0.20 | 6 | 30 | 46.3
+ |  | 12.5.3.2 | Legal fees |  |  | 0.80 | 23 | 30 | 35.1
+ |  | 12.5.3.3 | Funeral expenses |  |  | 0.5 | 16 | 20 | 33.9
+ |  | 12.5.3.4 | TU and professional organisations |  |  | 0.80 | 23 | 520 | 14.8
+ |  | 12.5.3.5 | Other payments for services e.g. photocopying |  |  | 0.00~ | 1 | 40 | 30.6
+1-12 | All expenditure groups |  |  |  |  | 582.50 | 16721 | 5,000 | 1.3
+13 | Other expenditure items |  |  |  |  | 94.10 | 2702 | 4,850 | 2
+13.1 | Housing: mortgage interest payments, council tax etc. |  |  |  |  | 65.30 | 1875 | 4,670 | 1.8
+ | 13.1.1 | Mortgage interest payments |  |  |  | 30.40 | 873 | 1,450 | 3
+ | 13.1.2 | Mortgage protection premiums |  |  |  | 1.00 | 29 | 480 | 7.1
+ | 13.1.3 | Council tax, domestic rates |  |  |  | 32.30 | 926 | 4,660 | 0.8
+ | 13.1.4 | Council tax, mortgage (second dwelling) |  |  |  | 1.60 | 47 | 40 | 28
+13.2 | Licences, fines and transfers |  |  |  |  | 4.70 | 135 | 3,690 | 3
+ | 13.2.1 | Stamp duty, licences and fines (excluding motoring fines) |  |  |  | 0.50 | 13 | 60 | 22
+ | 13.2.2 | Motoring fines |  |  |  | 0.2 | 6 | 20 | 33.799999999999997
+ | 13.2.3 | Motor vehicle road taxation payments less refunds |  |  |  | 4.00 | 116 | 3,670 | 1.8
+13.3 | Holiday spending |  |  |  |  | 8.50 | 245 | 200 | 11.6
+ | 13.3.1 | Money spent abroad |  |  |  | 8.50 | 244 | 200 | 11.6
+ | 13.3.2 | Duty free goods bought in UK |  |  |  | .. | .. | .. | ..
+Note: The commodity and service categories are not comparable with those in publications before 2001-02.
+The numbering is sequential, it does not use actual COICOP codes.
+Please see background notes for symbols and conventions used in this report.
+13 For FYE 2019 onwards, information about insurance for household appliances was collected in the questionnaire in addition to the diary. In previous years, 
+  this was based on diary data only.
+14 For FYE 2019 onwards, critical illness cover, personal accident insurance and other medical insurance are included here. In previous years, these were 
+  included in other insurance.
+15 For FYE 2019 onwards, information about insurance for non-package holiday and other travel insurance was collected in the questionnaire in addition to the 
+  diary. In previous years, this was based on diary data only.
+Table A1
+Components of household expenditure (cont.) 
+UK, financial year ending 2025
+ |  |  |  |  |  | Average weekly | Total | Recording | Percentage
+ |  |  |  |  |  | expenditure | weekly | house- | standard 
+ |  |  |  |  |  | all house- | expenditure | holds | error (full
+ |  |  |  |  |  | holds (£) | (£ million) | in sample | method)
+Commodity or service |  |  |  |  | 
+13 | Other expenditure items (continued)
+13.4 | Money transfers and credit |  |  |  |  | 15.50 | 446 | 2,290 | 6.1
+ | 13.4.1 | Money, cash gifts given to children |  |  |  | 0.20 | 5 | 40 | 27.1
+ |  | 13.4.1.1 | Money given to children for specific purposes |  |  | 0.20 | 5 | 30 | 28.5
+ |  | 13.4.1.2 | Cash gifts to children (no specific purpose) |  |  | .. | .. | .. | ..
+ | 13.4.2 | Cash gifts and donations |  |  |  | 14.20 | 408 | 2,070 | 6.6
+ |  | 13.4.2.1 | Money/presents given to those outside the household |  |  | 4.90 | 142 | 690 | 10.5
+ |  | 13.4.2.2 | Charitable donations and subscriptions |  |  | 3.10 | 88 | 1,400 | 8
+ |  | 13.4.2.3 | Money sent abroad |  |  | 3.20 | 92 | 290 | 15.5
+ |  | 13.4.2.4 | Maintenance allowance expenditure |  |  | 3.00 | 87 | 130 | 17.7
+ | 13.4.3 | Club instalment payments (child) and interest on credit cards |  |  |  | 1.10 | 33 | 410 | 11
+ |  | 13.4.3.1 | Club instalment payment |  |  | : | : | : | :
+ |  | 13.4.3.2 | Interest on credit cards |  |  | 1.10 | 33 | 410 | 11
+Total expenditure |  |  |  |  |  | 676.60 | 19423 | 5,000 | 1.2
+14 | Other items recorded
+14.1 | Life assurance, contributions to pension funds |  |  |  |  | 46.60 | 1338 | 3,040 | 3.5
+ | 14.1.1 | Life assurance premiums |  |  |  | 3.30 | 94 | 1,490 | 5.2
+ | 14.1.2 | Contributions to pension and superannuation funds etc. |  |  |  | 37.80 | 1084 | 2,430 | 3.4
+ | 14.1.3 | Personal pensions |  |  |  | 5.60 | 161 | 310 | 16.600000000000001
+14.2 | Other insurance including friendly societies |  |  |  |  | 2.80 | 81 | 1,630 | 3.5
+14.3 | Income tax, payments less refunds |  |  |  |  | 159.50 | 4579 | 3,960 | 3.2
+ | 14.3.1 | Income tax paid by employees under PAYE |  |  |  | 118.80 | 3410 | 2,710 | 3.1
+ | 14.3.2 | Income tax paid direct e.g. by retired or unoccupied persons |  |  |  | 4.80 | 137 | 240 | 18.8
+ | 14.3.3 | Income tax paid direct by self-employed |  |  |  | 8.80 | 254 | 240 | 14.7
+ | 14.3.4 | Income tax deducted at source from income under covenant from
+ |  | investments or from annuities and pensions |  |  |  | 20.90 | 600 | 1,410 | 8.4
+ | 14.3.5 | Income tax on bonus earnings |  |  |  | 7.50 | 215 | 800 | 15.5
+ | 14.3.6 | Income tax refunds under PAYE |  |  |  | [0.10] | [4] | 20 | 47.9
+ | 14.3.7 | Income tax refunds other than PAYE |  |  |  | 1.10 | 32 | 210 | 15.5
+14.4 | National insurance contribution |  |  |  |  | 33.90 | 974 | 2,690 | 1.6
+ | 14.4.1 | NI contributions paid by employees |  |  |  | 33.70 | 967 | 2,660 | 1.6
+ | 14.4.2 | NI contributions paid by non-employees |  |  |  | 0.20 | 7 | 50 | 20.6
+14.5 | Purchase or alteration of dwellings (contracted out), mortgages |  |  |  |  | 79.10 | 2270 | 1,970 | 6.9
+ | 14.5.1 | Outright purchase of houses, flats etc. including deposits |  |  |  | .. | .. | .. | ..
+ | 14.5.2 | Capital repayment of mortgage |  |  |  | 37.50 | 1077 | 1,380 | 3
+ | 14.5.3 | Central heating installation |  |  |  | 1.90 | 55 | 130 | 17.899999999999999
+ | 14.5.4 | DIY improvements: Double glazing, kitchen units, sheds etc. |  |  |  | 1.90 | 53 | 70 | 35
+ | 14.5.5 | Home improvements - contracted out |  |  |  | 26.90 | 771 | 660 | 10
+ | 14.5.6 | Bathroom fittings |  |  |  | 0.30 | 8 | 60 | 22.1
+ | 14.5.7 | Purchase of materials for Capital Improvements |  |  |  | .. | .. | .. | ..
+ | 14.5.8 | Purchase of second dwelling |  |  |  | 9.20 | 265 | 50 | 45.2
+14.6 | Savings and investments |  |  |  |  | 7.20 | 206 | 480 | 9.3000000000000007
+ | 14.6.1 | Savings, investments (excluding AVCs) |  |  |  | 6.10 | 176 | 400 | 10.199999999999999
+ | 14.6.2 | Additional Voluntary Contributions |  |  |  | 1.00 | 28 | 70 | 21.8
+ | 14.6.3 | Food stamps, other food related expenditure |  |  |  | 0.10 | 3 | 40 | 32.700000000000003
+14.7 | Pay off loan to clear other debt |  |  |  |  | 2.50 | 72 | 170 | 12.6
+14.8 | Windfall receipts from gambling etc.16 |  |  |  |  | 0.20 | 7 | 90 | 23.5
+Note: The commodity and service categories are not comparable with those in publications before 2001-02.
+The numbering is sequential, it does not use actual COICOP codes.
+Please see background notes for symbols and conventions used in this report.
+16 Expressed as an income figure as opposed to an expenditure figure.
+Source: Office for National Statistics

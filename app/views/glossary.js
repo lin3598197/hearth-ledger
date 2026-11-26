@@ -3,7 +3,7 @@
 const TERMS = [
   ['APR', 'Annual percentage rate', 'The interest rate on borrowing expressed as a yearly rate, including most fees. It is the number to compare between two loans, but not the number that tells you what you will pay — a £3,000 card at 24.71% APR costs about £62 a month in interest alone if you pay nothing off.'],
   ['AER', 'Annual equivalent rate', 'The same idea for savings: what an account pays over a year, with compounding included. A monthly-interest account quoting 2.50% a month-equivalent is about 2.53% AER.'],
-  ['Bank Rate', 'The Bank of England base rate', 'The rate the Bank of England pays on reserves, set eight times a year. It is 4.00% from 4 November 2026. Mortgages, cards and savings follow it loosely, not exactly.'],
+  ['Bank Rate', 'The Bank of England base rate', 'The rate the Bank of England pays on reserves, set eight times a year. It is 4.00% from 5 November 2026. Mortgages, cards and savings follow it loosely, not exactly.'],
   ['Benefit cap', 'A ceiling on total benefit income', 'A limit on the total means-tested benefits a household can receive: £25,323 a year in Greater London, £16,967 outside it, for a couple or a single person with a child; £16,967 for a single adult without children.'],
   ['CPI', 'Consumer Prices Index', 'The main measure of inflation, tracking a basket of goods and services. It was 3.6% in the 12 months to October 2026. CPIH adds owner-occupiers\u2019 housing costs and stood at 3.7%.'],
   ['Disposable income', 'What is left after direct taxes', 'Income after Income Tax, National Insurance and Council Tax, including benefits and pensions. Median UK household disposable income was £39,200 in the year to March 2025 — the benchmark this site uses for shares.'],

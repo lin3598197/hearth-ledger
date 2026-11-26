@@ -1,9 +1,6 @@
-{
-  "cover": "1-budget.png",
-  "shots": [
-    { "file": "1-budget.png", "route": "#/budget", "viewport": "1280x900", "shows": "The budget calculator with its sourced defaults: take-home pay, grouped bills, the surplus verdict and the spending donut." },
-    { "file": "2-debt.png", "route": "#/debt", "viewport": "1280x900", "shows": "The debt calculator: balance, Bank of England rate, monthly payment, the amortisation schedule and the falling-balance chart." },
-    { "file": "3-benefits.png", "route": "#/benefits", "viewport": "1280x900", "shows": "The Universal Credit estimate with its line-by-line working, above the eight supports with 2026-27 rates." },
-    { "file": "4-savings-phone.png", "route": "#/savings", "viewport": "390x844", "shows": "The savings page on a phone: months of cover, target progress ring and the sourced essential-spending table." }
-  ]
-}
+[
+  { "file": "1-budget.png", "path": "#/budget", "viewport": { "width": 1280, "height": 900 } },
+  { "file": "2-debt.png", "path": "#/debt", "viewport": { "width": 1280, "height": 900 } },
+  { "file": "3-benefits.png", "path": "#/benefits", "viewport": { "width": 1280, "height": 900 } },
+  { "file": "4-savings-phone.png", "path": "#/savings", "viewport": { "width": 390, "height": 844 } }
+]
